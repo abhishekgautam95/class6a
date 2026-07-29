@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+/* Print specific overrides to ensure the certificate looks good */
+@media print {
+  body {
+    background-color: white !important;
+    color: black !important;
+  }
+}
+
